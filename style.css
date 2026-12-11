@@ -12,3 +12,13 @@
 .certificate-viewer p{color:#c5d0d9;font-size:12px;margin-top:12px}
 .viewer-close{position:absolute;top:20px;right:25px;background:none;border:0;color:#fff;font-size:38px;cursor:pointer}
 @media(max-width:580px){.skill-logos{gap:12px}.skill-logos img{width:35px;height:35px}.certificate-viewer{padding:15px}}
+
+/* CampusNova featured-project presentation */
+.campusnova-project{position:relative;overflow:hidden}
+.campusnova-project:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.campusnova-intro{max-width:850px;color:var(--text);font-size:16px;margin:3px 0 0}
+.campusnova-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
+.campusnova-ctas .button{display:inline-flex;align-items:center;justify-content:center;margin:0}
+.demo-note{padding:15px 17px;border:1px solid #49645e;background:#0e1b1b;border-radius:9px;color:#b8c8c8;font-size:13px;line-height:1.65}
+.demo-note strong{color:var(--accent)}
+@media(max-width:580px){.campusnova-ctas{display:grid}.campusnova-ctas .button{width:100%;text-align:center}}

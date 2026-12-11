@@ -14,14 +14,15 @@ I am continuously developing my technical abilities through academic work, indep
 
 ### CampusNova — Academic Hub
 
-An academic platform under development designed to bring together students, lecturers, and administrators through role-based dashboards and academic workflows.
+A university-focused academic platform I initiated and am actively developing, with dedicated experiences for students, lecturers, and administrators.
 
-**Key Features & Areas:**
-- Role-based student, lecturer, and administrator dashboards.
-- Academic support and information workflows.
-- Attendance solutions involving geofencing and Bluetooth.
-- Backend API integration.
-- AI-assisted capabilities.
+- **Live web demo:** https://campusnova-web-demo.onrender.com/
+- **Demo source code:** https://github.com/charlesk513/CampusNova_demo
+- **Wider application:** Flutter client with a FastAPI backend; the full application remains under development.
+- **Demonstrated web workflows:** separate student and lecturer demo workspaces, programme-aware dashboard views, attendance session/record workflows, and live cross-device updates for the attendance demonstration.
+- **Wider product direction:** academic support, role-based access, AI-assisted learning, and attendance options that include Bluetooth and geofencing.
+
+**Demo scope:** The deployed website is a lightweight preview using sample academic data. Attendance interactions in this web demo are simulated; Bluetooth and geofencing attendance are planned capabilities of the wider project and should not be interpreted as implemented in this demo.
 
 ### Ekiriisa — Agricultural Data Insights
 
